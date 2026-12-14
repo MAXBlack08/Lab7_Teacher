@@ -4,7 +4,7 @@
 using namespace std;
 
 double deg2rad(double deg){
-    return deg * M_PI / 180.0;
+    return  deg * M_PI / 180.0;
 }
 
 double rad2deg(double rad){
